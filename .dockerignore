@@ -1,0 +1,6 @@
+.git
+.dvc/cache
+mlruns
+.venv
+__pycache__
+results
