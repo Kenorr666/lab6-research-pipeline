@@ -44,3 +44,6 @@ dvc push
 
 ## Середовище локальної перевірки
 Python 3.13.5; NumPy 2.3.5; pandas 2.2.3; scikit-learn 1.8.0; Linux x86_64. Час виміряно тільки для model.fit(). Повторено той самий поділ; це перевірка repeatability, не статистична оцінка на різних seed.
+
+## Автоматизований сценарій для Windows
+Файл `finish_lab6.ps1` підготовлено для чистої розпакованої копії. Перед запуском встановіть Git, Python 3.9 і Docker Desktop; запустіть Docker Desktop, задайте власні Git name/email. У PowerShell виконайте `powershell -ExecutionPolicy Bypass -File .\finish_lab6.ps1`. Якщо Docker поки недоступний, додайте `-SkipDocker`. Сценарій не перевірено у Windows: він зупиняється при помилці, а не імітує успіх. Він не публікує нічого в GitHub. Виконайте ручні кроки з README для публікації й доступного DVC remote. Справжні знімки термінала локальної перевірки містяться в `evidence/`; вони не є знімками MLflow UI.
