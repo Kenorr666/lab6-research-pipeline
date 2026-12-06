@@ -15,7 +15,7 @@ mlflow ui --backend-store-uri ./mlruns
 Локальний перевірений варіант без MLflow: Python 3.13.5, `python -m pip install -r requirements-local.txt`, `python train.py --no-mlflow`.
 
 ## Git + DVC
-Папка містить локальну історію Git (не GitHub). Після розпакування встановіть власне ім'я та email для майбутніх комітів. Дані спочатку включено у ZIP для зручності, у Git вони ігноруються. Для переведення під DVC:
+Папка містить локальну історію Git (не GitHub). Після розпакування встановіть власне ім'я та email для майбутніх комітів. Дані спочатку включено у ZIP для зручності, у Git вони поки не відстежуються. Для переведення під DVC:
 ```powershell
 git config user.name "ВАШЕ ІМ'Я"
 git config user.email "ВАШ EMAIL"
