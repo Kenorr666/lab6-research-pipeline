@@ -4,3 +4,6 @@ mlruns
 .venv
 __pycache__
 results
+.dvc-backup*
+evidence
+.dvc/tmp
