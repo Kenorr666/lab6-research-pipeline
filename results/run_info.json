@@ -1,0 +1,7 @@
+{
+  "data_sha256": "fbce01d0dd8aa5f361e0eaf77e2455dd73cbef9583b696ebd4ac90c09dfc2e7a",
+  "n_rows": 120,
+  "train_rows": 96,
+  "test_rows": 24,
+  "mlflow_enabled": true
+}
